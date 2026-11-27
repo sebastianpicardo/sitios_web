@@ -1,0 +1,11 @@
+{
+  // Cloudflare Worker (static assets) para el sitio de HCV Limache.
+  // Sirve los archivos compilados por Vite desde ./dist con fallback SPA.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "hospital-veterinario-limache",
+  "compatibility_date": "2026-11-27",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  }
+}

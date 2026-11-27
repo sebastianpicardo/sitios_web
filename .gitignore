@@ -1,0 +1,9 @@
+# Wrangler local state / account cache (no commitear)
+.wrangler/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
